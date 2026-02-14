@@ -32,8 +32,8 @@ git commit -m "Initial commit: FoodVision backend and React frontend"
 Copy the commands shown on GitHub under "…or push an existing repository from the command line". They will look like this:
 
 ```bash
+git remote add origin https://github.com/yassiramrani/DIABLIFE.git
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/diablife-ai.git
 git push -u origin main
 ```
 
