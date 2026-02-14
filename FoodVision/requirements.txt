@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+google-generativeai
+pillow
+sqlalchemy
+# Relaxed versions for better compatibility
+numpy
+pandas
+matplotlib
+requests
+streamlit
+firebase-admin
+python-dotenv
